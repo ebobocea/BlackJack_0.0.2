@@ -9,8 +9,8 @@ struct CardView: View {
 
     var body: some View {
         ZStack {
-            face("red_back").opacity(isFaceUp ? 0 : 1)
-            face(card.imageName)
+            CardBack(height: height).opacity(isFaceUp ? 0 : 1)
+            face
                 .rotation3DEffect(.degrees(180), axis: (0, 1, 0))
                 .opacity(isFaceUp ? 1 : 0)
         }
@@ -20,8 +20,8 @@ struct CardView: View {
         .accessibilityLabel(isFaceUp ? card.name : "Face-down card")
     }
 
-    private func face(_ name: String) -> some View {
-        Image(name)
+    private var face: some View {
+        Image(card.imageName)
             .resizable()
             .frame(width: height * Self.aspectRatio, height: height)
             .clipShape(.rect(cornerRadius: height * 0.045))

@@ -27,6 +27,8 @@ struct Stats: Codable, Equatable {
 final class GameModel {
     private(set) var game: BlackjackGame
     private(set) var stats: Stats
+    /// The hint on screen. Any move clears it.
+    private(set) var hint: Hint?
 
     @ObservationIgnored private let defaults: UserDefaults
     private static let bankrollKey = "bankroll"
@@ -53,6 +55,7 @@ final class GameModel {
     func stand() { update { $0.stand() } }
     func double() { update { $0.double() } }
     func split() { update { $0.split() } }
+    func showHint() { withAnimation { hint = game.hint } }
     func newRound() { update { $0.newRound() } }
 
     func deal() {
@@ -74,7 +77,10 @@ final class GameModel {
 
     private func update(_ change: (inout BlackjackGame) -> Void) {
         let wasAutomatic = game.isAutomatic
-        withAnimation(.spring(duration: 0.4)) { change(&game) }
+        withAnimation(.spring(duration: 0.4)) {
+            hint = nil
+            change(&game)
+        }
         if game.isAutomatic && !wasAutomatic {
             Task { await runAutomaticSteps() }
         }

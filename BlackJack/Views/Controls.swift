@@ -75,6 +75,25 @@ struct TableButton: View {
     }
 }
 
+struct HeaderButton: View {
+    let systemImage: String
+    let label: String
+    let action: () -> Void
+    @Environment(\.isEnabled) private var isEnabled
+
+    var body: some View {
+        Button(action: action) {
+            Image(systemName: systemImage)
+                .foregroundStyle(.white)
+                .frame(width: 44, height: 44)
+                .background(.black.opacity(0.3), in: .circle)
+                .opacity(isEnabled ? 1 : 0.35)
+        }
+        .buttonStyle(PressStyle())
+        .accessibilityLabel(label)
+    }
+}
+
 struct TotalBadge: View {
     let hand: Hand
     var isActive = false

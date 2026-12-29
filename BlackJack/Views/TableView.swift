@@ -60,13 +60,9 @@ struct TableView: View {
             }
             .accessibilityElement(children: .combine)
             Spacer()
-            Button { isShowingStats = true } label: {
-                Image(systemName: "chart.bar.fill")
-                    .foregroundStyle(.white)
-                    .frame(width: 44, height: 44)
-                    .background(.black.opacity(0.3), in: .circle)
-            }
-            .accessibilityLabel("Statistics and rules")
+            HeaderButton(systemImage: "lightbulb.fill", label: "Hint") { model.showHint() }
+                .disabled(!game.canAct)
+            HeaderButton(systemImage: "chart.bar.fill", label: "Statistics and rules") { isShowingStats = true }
         }
         .padding(.top, 4)
     }
@@ -152,6 +148,10 @@ struct TableView: View {
             if game.phase == .settled {
                 Text(resultTitle).font(.title.bold()).foregroundStyle(.white)
                 Text(netText).font(.headline.monospacedDigit()).foregroundStyle(Color.gold)
+            } else if let hint = model.hint {
+                Label(hint.move.rawValue, systemImage: "lightbulb.fill")
+                    .font(.title2.bold()).foregroundStyle(Color.gold)
+                Text(hint.reason).font(.subheadline).foregroundStyle(.white)
             } else {
                 Text("Blackjack pays 3 to 2").font(.headline).foregroundStyle(Color.gold.opacity(0.85))
                 Text("Dealer stands on all 17s").font(.caption).foregroundStyle(.white.opacity(0.65))
