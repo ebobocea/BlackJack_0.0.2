@@ -22,20 +22,26 @@ struct Stats: Codable, Equatable {
     }
 }
 
-/// Connects the rules to the screen: pacing, animation and saving.
+/// Connects the rules to the screen: pacing, animation, sound and saving.
 @MainActor @Observable
 final class GameModel {
     private(set) var game: BlackjackGame
     private(set) var stats: Stats
     /// The hint on screen. Any move clears it.
     private(set) var hint: Hint?
+    var isMuted: Bool {
+        didSet { defaults.set(isMuted, forKey: Self.mutedKey) }
+    }
 
     @ObservationIgnored private let defaults: UserDefaults
+    @ObservationIgnored private let sounds = SoundPlayer()
     private static let bankrollKey = "bankroll"
     private static let statsKey = "stats"
+    private static let mutedKey = "isMuted"
 
     init(defaults: UserDefaults = .standard) {
         self.defaults = defaults
+        isMuted = defaults.bool(forKey: Self.mutedKey)
         let bankroll = defaults.object(forKey: Self.bankrollKey) as? Int ?? BlackjackGame.startingBankroll
         stats = defaults.data(forKey: Self.statsKey)
             .flatMap { try? JSONDecoder().decode(Stats.self, from: $0) } ?? Stats()
@@ -76,12 +82,13 @@ final class GameModel {
     }
 
     private func update(_ change: (inout BlackjackGame) -> Void) {
-        let wasAutomatic = game.isAutomatic
+        let old = game
         withAnimation(.spring(duration: 0.4)) {
             hint = nil
             change(&game)
         }
-        if game.isAutomatic && !wasAutomatic {
+        playSound(after: old)
+        if game.isAutomatic && !old.isAutomatic {
             Task { await runAutomaticSteps() }
         }
     }
@@ -89,12 +96,18 @@ final class GameModel {
     private func runAutomaticSteps() async {
         while game.isAutomatic {
             try? await Task.sleep(for: .milliseconds(game.phase == .dealing ? 280 : 600))
+            let old = game
             withAnimation(.spring(duration: 0.4)) { game.advance() }
+            playSound(after: old)
         }
         if game.phase == .settled {
             stats.record(game.hands, bankroll: game.bankroll)
             save()
         }
+    }
+
+    private func playSound(after old: BlackjackGame) {
+        if !isMuted, let effect = SoundEffect.between(old, game) { sounds.play(effect) }
     }
 
     /// Runs only between rounds, so quitting mid-hand gives the bet back.

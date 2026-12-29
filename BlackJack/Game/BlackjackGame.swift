@@ -51,6 +51,8 @@ struct BlackjackGame {
         newRound()
     }
 
+    var cardsOnTable: Int { hands.reduce(dealer.cards.count) { $0 + $1.cards.count } }
+
     // MARK: Round flow
 
     /// Clears the table and keeps the same bet, lowered if it is no longer affordable.

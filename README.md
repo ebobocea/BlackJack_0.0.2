@@ -12,6 +12,7 @@ A blackjack game for iPhone and iPad, written in SwiftUI. It uses play chips onl
 - Bet with chips, hit, stand, double, and split up to four hands
 - Tap the light bulb for the best move and the reason behind it
 - Balance and statistics are saved between games
+- Card, chip and win sounds, with a mute button
 - Dealing and card-flip animations, haptics and VoiceOver labels
 - Layouts for iPhone and iPad
 
@@ -43,7 +44,8 @@ player, then the dealer's hole card.
 | --- | --- |
 | `BlackJack/Game/BlackjackGame.swift` | The rules, with no knowledge of the screen |
 | `BlackJack/Game/Strategy.swift` | Basic strategy behind the hints |
-| `BlackJack/Game/GameModel.swift` | Pacing, animation and saving |
+| `BlackJack/Game/GameModel.swift` | Pacing, animation, sound and saving |
+| `BlackJack/Sounds/` | Sound effects, made by `Tools/make_sounds.py` |
 | `BlackJack/Views/` | The table, cards and controls |
 | `BlackJackTests/` | Tests for the rules and the strategy |
 

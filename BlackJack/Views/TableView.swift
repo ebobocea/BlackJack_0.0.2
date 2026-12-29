@@ -35,16 +35,12 @@ struct TableView: View {
         }
         .dynamicTypeSize(...DynamicTypeSize.xxLarge)
         .sheet(isPresented: $isShowingStats) { StatsView(model: model) }
-        .sensoryFeedback(.impact(weight: .light), trigger: cardsOnTable)
+        .sensoryFeedback(.impact(weight: .light), trigger: game.cardsOnTable)
         .sensoryFeedback(.selection, trigger: game.bet)
         .sensoryFeedback(trigger: game.phase) { _, phase in
             guard phase == .settled else { return nil }
             return game.lastNet > 0 ? .success : game.lastNet < 0 ? .error : .warning
         }
-    }
-
-    private var cardsOnTable: Int {
-        game.dealer.cards.count + game.hands.reduce(0) { $0 + $1.cards.count }
     }
 
     // MARK: Header
@@ -62,6 +58,8 @@ struct TableView: View {
             Spacer()
             HeaderButton(systemImage: "lightbulb.fill", label: "Hint") { model.showHint() }
                 .disabled(!game.canAct)
+            HeaderButton(systemImage: model.isMuted ? "speaker.slash.fill" : "speaker.wave.2.fill",
+                         label: model.isMuted ? "Turn sounds on" : "Mute sounds") { model.isMuted.toggle() }
             HeaderButton(systemImage: "chart.bar.fill", label: "Statistics and rules") { isShowingStats = true }
         }
         .padding(.top, 4)
