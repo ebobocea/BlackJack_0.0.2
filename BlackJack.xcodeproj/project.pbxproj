@@ -3,36 +3,31 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 55;
+	objectVersion = 77;
 	objects = {
 
-/* Begin PBXBuildFile section */
-		E62CEA5527EF160C00B7C099 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = E62CEA5427EF160C00B7C099 /* AppDelegate.swift */; };
-		E62CEA5727EF160C00B7C099 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = E62CEA5627EF160C00B7C099 /* SceneDelegate.swift */; };
-		E62CEA5927EF160C00B7C099 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = E62CEA5827EF160C00B7C099 /* ViewController.swift */; };
-		E62CEA5C27EF160C00B7C099 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = E62CEA5A27EF160C00B7C099 /* Main.storyboard */; };
-		E62CEA5E27EF160F00B7C099 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = E62CEA5D27EF160F00B7C099 /* Assets.xcassets */; };
-		E62CEA6127EF160F00B7C099 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = E62CEA5F27EF160F00B7C099 /* LaunchScreen.storyboard */; };
-		E62CEA7C27EFCE3000B7C099 /* Card.swift in Sources */ = {isa = PBXBuildFile; fileRef = E62CEA7B27EFCE3000B7C099 /* Card.swift */; };
-		E68A76DE2857296800F8FC43 /* PlayerLogic.swift in Sources */ = {isa = PBXBuildFile; fileRef = E68A76DD2857296800F8FC43 /* PlayerLogic.swift */; };
-		E68A76E028572C9E00F8FC43 /* DeckOfCards.swift in Sources */ = {isa = PBXBuildFile; fileRef = E68A76DF28572C9E00F8FC43 /* DeckOfCards.swift */; };
-		E6B71EED2857748E004A2E40 /* ValueOfCards.swift in Sources */ = {isa = PBXBuildFile; fileRef = E6B71EEC2857748E004A2E40 /* ValueOfCards.swift */; };
-/* End PBXBuildFile section */
+/* Begin PBXContainerItemProxy section */
+		E6AA00000000000000000001 = {isa = PBXContainerItemProxy; containerPortal = E62CEA4927EF160C00B7C099; proxyType = 1; remoteGlobalIDString = E62CEA5027EF160C00B7C099; remoteInfo = BlackJack; };
+/* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
 		E62CEA5127EF160C00B7C099 /* BlackJack.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BlackJack.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		E62CEA5427EF160C00B7C099 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
-		E62CEA5627EF160C00B7C099 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
-		E62CEA5827EF160C00B7C099 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
-		E62CEA5B27EF160C00B7C099 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
-		E62CEA5D27EF160F00B7C099 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
-		E62CEA6027EF160F00B7C099 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
-		E62CEA6227EF160F00B7C099 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
-		E62CEA7B27EFCE3000B7C099 /* Card.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Card.swift; sourceTree = "<group>"; };
-		E68A76DD2857296800F8FC43 /* PlayerLogic.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayerLogic.swift; sourceTree = "<group>"; };
-		E68A76DF28572C9E00F8FC43 /* DeckOfCards.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeckOfCards.swift; sourceTree = "<group>"; };
-		E6B71EEC2857748E004A2E40 /* ValueOfCards.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ValueOfCards.swift; sourceTree = "<group>"; };
+		E6AA00000000000000000002 /* BlackJackTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BlackJackTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		E6AA00000000000000000003 /* BlackJack */ = {isa = PBXFileSystemSynchronizedRootGroup; path = BlackJack; sourceTree = "<group>"; };
+		E6AA00000000000000000004 /* BlackJackTests */ = {isa = PBXFileSystemSynchronizedRootGroup; path = BlackJackTests; sourceTree = "<group>"; };
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXGroup section */
+		E62CEA4827EF160C00B7C099 = {isa = PBXGroup; children = (E6AA00000000000000000003, E6AA00000000000000000004, E62CEA5227EF160C00B7C099, ); sourceTree = "<group>"; };
+		E62CEA5227EF160C00B7C099 /* Products */ = {isa = PBXGroup; children = (E62CEA5127EF160C00B7C099, E6AA00000000000000000002, ); name = Products; sourceTree = "<group>"; };
+/* End PBXGroup section */
+
+/* Begin PBXTargetDependency section */
+		E6AA00000000000000000005 = {isa = PBXTargetDependency; target = E62CEA5027EF160C00B7C099; targetProxy = E6AA00000000000000000001; };
+/* End PBXTargetDependency section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		E62CEA4E27EF160C00B7C099 /* Frameworks */ = {
@@ -43,43 +38,6 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
-
-/* Begin PBXGroup section */
-		E62CEA4827EF160C00B7C099 = {
-			isa = PBXGroup;
-			children = (
-				E62CEA5327EF160C00B7C099 /* BlackJack */,
-				E62CEA5227EF160C00B7C099 /* Products */,
-			);
-			sourceTree = "<group>";
-		};
-		E62CEA5227EF160C00B7C099 /* Products */ = {
-			isa = PBXGroup;
-			children = (
-				E62CEA5127EF160C00B7C099 /* BlackJack.app */,
-			);
-			name = Products;
-			sourceTree = "<group>";
-		};
-		E62CEA5327EF160C00B7C099 /* BlackJack */ = {
-			isa = PBXGroup;
-			children = (
-				E62CEA5427EF160C00B7C099 /* AppDelegate.swift */,
-				E62CEA5627EF160C00B7C099 /* SceneDelegate.swift */,
-				E62CEA5827EF160C00B7C099 /* ViewController.swift */,
-				E6B71EEC2857748E004A2E40 /* ValueOfCards.swift */,
-				E68A76DD2857296800F8FC43 /* PlayerLogic.swift */,
-				E62CEA7B27EFCE3000B7C099 /* Card.swift */,
-				E68A76DF28572C9E00F8FC43 /* DeckOfCards.swift */,
-				E62CEA5A27EF160C00B7C099 /* Main.storyboard */,
-				E62CEA5D27EF160F00B7C099 /* Assets.xcassets */,
-				E62CEA5F27EF160F00B7C099 /* LaunchScreen.storyboard */,
-				E62CEA6227EF160F00B7C099 /* Info.plist */,
-			);
-			path = BlackJack;
-			sourceTree = "<group>";
-		};
-/* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
 		E62CEA5027EF160C00B7C099 /* BlackJack */ = {
@@ -94,10 +52,23 @@
 			);
 			dependencies = (
 			);
+			fileSystemSynchronizedGroups = (E6AA00000000000000000003, );
 			name = BlackJack;
 			productName = BlackJack;
 			productReference = E62CEA5127EF160C00B7C099 /* BlackJack.app */;
 			productType = "com.apple.product-type.application";
+		};
+		E6AA00000000000000000006 /* BlackJackTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E6AA00000000000000000007;
+			buildPhases = (E6AA00000000000000000008, );
+			buildRules = ();
+			dependencies = (E6AA00000000000000000005, );
+			fileSystemSynchronizedGroups = (E6AA00000000000000000004, );
+			name = BlackJackTests;
+			productName = BlackJackTests;
+			productReference = E6AA00000000000000000002;
+			productType = "com.apple.product-type.bundle.unit-test";
 		};
 /* End PBXNativeTarget section */
 
@@ -106,16 +77,17 @@
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
-				LastSwiftUpdateCheck = 1330;
-				LastUpgradeCheck = 1330;
+				LastSwiftUpdateCheck = 2730;
+				LastUpgradeCheck = 2730;
 				TargetAttributes = {
 					E62CEA5027EF160C00B7C099 = {
 						CreatedOnToolsVersion = 13.3;
 					};
+					E6AA00000000000000000006 = {TestTargetID = E62CEA5027EF160C00B7C099; };
 				};
 			};
 			buildConfigurationList = E62CEA4C27EF160C00B7C099 /* Build configuration list for PBXProject "BlackJack" */;
-			compatibilityVersion = "Xcode 13.0";
+			preferredProjectObjectVersion = 77;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -128,6 +100,7 @@
 			projectRoot = "";
 			targets = (
 				E62CEA5027EF160C00B7C099 /* BlackJack */,
+				E6AA00000000000000000006 /* BlackJackTests */,
 			);
 		};
 /* End PBXProject section */
@@ -137,9 +110,6 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				E62CEA6127EF160F00B7C099 /* LaunchScreen.storyboard in Resources */,
-				E62CEA5E27EF160F00B7C099 /* Assets.xcassets in Resources */,
-				E62CEA5C27EF160C00B7C099 /* Main.storyboard in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -150,36 +120,11 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				E62CEA5927EF160C00B7C099 /* ViewController.swift in Sources */,
-				E68A76E028572C9E00F8FC43 /* DeckOfCards.swift in Sources */,
-				E68A76DE2857296800F8FC43 /* PlayerLogic.swift in Sources */,
-				E62CEA5527EF160C00B7C099 /* AppDelegate.swift in Sources */,
-				E62CEA5727EF160C00B7C099 /* SceneDelegate.swift in Sources */,
-				E6B71EED2857748E004A2E40 /* ValueOfCards.swift in Sources */,
-				E62CEA7C27EFCE3000B7C099 /* Card.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		E6AA00000000000000000008 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
 /* End PBXSourcesBuildPhase section */
-
-/* Begin PBXVariantGroup section */
-		E62CEA5A27EF160C00B7C099 /* Main.storyboard */ = {
-			isa = PBXVariantGroup;
-			children = (
-				E62CEA5B27EF160C00B7C099 /* Base */,
-			);
-			name = Main.storyboard;
-			sourceTree = "<group>";
-		};
-		E62CEA5F27EF160F00B7C099 /* LaunchScreen.storyboard */ = {
-			isa = PBXVariantGroup;
-			children = (
-				E62CEA6027EF160F00B7C099 /* Base */,
-			);
-			name = LaunchScreen.storyboard;
-			sourceTree = "<group>";
-		};
-/* End PBXVariantGroup section */
 
 /* Begin XCBuildConfiguration section */
 		E62CEA6327EF160F00B7C099 /* Debug */ = {
@@ -232,7 +177,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 15.4;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
@@ -286,7 +231,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 15.4;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				SDKROOT = iphoneos;
@@ -305,23 +250,23 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = 2B43974B8L;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = BlackJack/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = BlackJack;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIMainStoryboardFile = Main;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 2.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.elisei.BlackJack;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_VERSION = 5.0;
+				SWIFT_VERSION = 6.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Debug;
@@ -335,27 +280,29 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = 2B43974B8L;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = BlackJack/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = BlackJack;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIMainStoryboardFile = Main;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 2.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.elisei.BlackJack;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_VERSION = 5.0;
+				SWIFT_VERSION = 6.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Release;
 		};
+		E6AA00000000000000000009 /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {BUNDLE_LOADER = "$(TEST_HOST)"; CODE_SIGN_STYLE = Automatic; DEVELOPMENT_TEAM = 2B43974B8L; GENERATE_INFOPLIST_FILE = YES; PRODUCT_BUNDLE_IDENTIFIER = com.elisei.BlackJackTests; PRODUCT_NAME = "$(TARGET_NAME)"; SWIFT_VERSION = 6.0; TARGETED_DEVICE_FAMILY = "1,2"; TEST_HOST = "$(BUILT_PRODUCTS_DIR)/BlackJack.app/BlackJack"; }; name = Debug; };
+		E6AA0000000000000000000A /* Release */ = {isa = XCBuildConfiguration; buildSettings = {BUNDLE_LOADER = "$(TEST_HOST)"; CODE_SIGN_STYLE = Automatic; DEVELOPMENT_TEAM = 2B43974B8L; GENERATE_INFOPLIST_FILE = YES; PRODUCT_BUNDLE_IDENTIFIER = com.elisei.BlackJackTests; PRODUCT_NAME = "$(TARGET_NAME)"; SWIFT_VERSION = 6.0; TARGETED_DEVICE_FAMILY = "1,2"; TEST_HOST = "$(BUILT_PRODUCTS_DIR)/BlackJack.app/BlackJack"; }; name = Release; };
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -377,6 +324,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
+		E6AA00000000000000000007 = {isa = XCConfigurationList; buildConfigurations = (E6AA00000000000000000009, E6AA0000000000000000000A, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
 /* End XCConfigurationList section */
 	};
 	rootObject = E62CEA4927EF160C00B7C099 /* Project object */;
